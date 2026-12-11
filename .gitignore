@@ -1,0 +1,15 @@
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+.env
+.env.*
+.kaggle/
+secrets/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini

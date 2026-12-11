@@ -1,0 +1,83 @@
+{
+  "total_task_executions": 102,
+  "unique_task_ids": 41,
+  "repeat_rates": [
+    0.3,
+    0.2,
+    0.2
+  ],
+  "repeat_sample_sd": 0.05773502691896256,
+  "unstable_pilot_tasks": [
+    "fastapi_14077",
+    "rich_3518",
+    "rich_3676"
+  ],
+  "groups": [
+    {
+      "experiment": "call_budget",
+      "arm": "28_calls",
+      "n": 10,
+      "resolved": 3,
+      "mean_duration_s": 164.86,
+      "max_duration_s": 278.4,
+      "tool_calls": 192,
+      "recorded_time_cap_hits": 0
+    },
+    {
+      "experiment": "call_budget",
+      "arm": "40_calls",
+      "n": 10,
+      "resolved": 4,
+      "mean_duration_s": 161.53,
+      "max_duration_s": 390.5,
+      "tool_calls": 186,
+      "recorded_time_cap_hits": 0
+    },
+    {
+      "experiment": "delivery_case",
+      "arm": "envunlock_021",
+      "n": 12,
+      "resolved": 1,
+      "mean_duration_s": 290.275,
+      "max_duration_s": 440.5,
+      "tool_calls": 305,
+      "recorded_time_cap_hits": 0
+    },
+    {
+      "experiment": "repeat_pilot",
+      "arm": "early_agent",
+      "n": 30,
+      "resolved": 7,
+      "mean_duration_s": 134.207,
+      "max_duration_s": 304.5,
+      "tool_calls": 1053,
+      "recorded_time_cap_hits": 2
+    },
+    {
+      "experiment": "time_budget",
+      "arm": "12_minutes",
+      "n": 20,
+      "resolved": 6,
+      "mean_duration_s": 245.445,
+      "max_duration_s": 528.9,
+      "tool_calls": 430,
+      "recorded_time_cap_hits": 0
+    },
+    {
+      "experiment": "time_budget",
+      "arm": "8_minutes",
+      "n": 20,
+      "resolved": 6,
+      "mean_duration_s": 268.25,
+      "max_duration_s": 783.9,
+      "tool_calls": 428,
+      "recorded_time_cap_hits": 3
+    }
+  ],
+  "delivery_categories": {
+    "collection_missing_inline_snapshot": 5,
+    "collection_missing_requested_module": 1,
+    "pass_with_empty_patch": 1,
+    "test_assertion_failure": 5
+  }
+}
