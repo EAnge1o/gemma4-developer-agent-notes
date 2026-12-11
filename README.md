@@ -52,6 +52,7 @@ These are historical public-leaderboard draws and local paired-evaluation result
 - [Submission package deduplication](docs/06-submission-deduplication.md)
 - [A better process next time](docs/07-what-we-would-do-differently.md)
 - [References and public sources](docs/08-references.md)
+- [Winners' postmortems, external-source audit and official results, 2026-12-12 (Chinese)](docs/09-winners-postmortems.zh-CN.md)
 - [Paper-style writeup: *When More Budget Does Not Fix the Bug*](paper/when-more-budget-does-not-fix-the-bug.md)
 
 ## What is deliberately absent

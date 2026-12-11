@@ -39,6 +39,7 @@
 - [提交包去重](docs/06-submission-deduplication.md)
 - [下一届应当怎样做](docs/07-what-we-would-do-differently.md)
 - [参考文献与公开来源](docs/08-references.md)
+- [获奖者赛后复盘、外部核查与官方结果（2026-12-12）](docs/09-winners-postmortems.zh-CN.md)
 - [论文式复盘：*When More Budget Does Not Fix the Bug*](paper/when-more-budget-does-not-fix-the-bug.md)
 
 ## 为什么没有代码和 ZIP

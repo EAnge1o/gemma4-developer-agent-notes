@@ -4,6 +4,24 @@
 
 - [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent)
 - [Gemma 4 Developer Agent Paper Track](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper)
+- [Official main leaderboard](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)
+- [Official Paper Track winners](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/hackathon-winners)
+- [Official small-model final leaderboard output](https://www.kaggle.com/code/ryanholbrook/gemma-4-developer-agent-small-model-leaderboard/output)
+
+## Post-competition result writeups
+
+The detailed Chinese synthesis is in [09-winners-postmortems.zh-CN.md](09-winners-postmortems.zh-CN.md).
+
+- [1st place: On the Robustness and Integrity of SWE Benchmarks](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/by-yurnero-alehandreus-conor)
+- [What Actually Improves an AI Coding Agent? 61 Experiments with Gemma 4](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/what-actually-improves-an-ai-coding-agent)
+- [331st Place (Silver): Offline Evals, Context Tuning & Why I Dropped LoRA](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/331st-place-silver-offline-evals-context-tunin)
+- [527th place (bronze): the budget moved the score, the prompt didn't](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/527th-place-bronze-the-budget-moved-the-score)
+- [975th: four identical submissions, and why our 0.20s became 0.17s](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/975th-four-identical-submissions-and-why-our-0-2)
+- [Small Coding Agents Fail at the Edit, Not the Search](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794341777277)
+- [CompactFork: Rerunning Coding Agents from Compaction Boundaries](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794212468838)
+- [RT-SWE-Bench: Passing Tests Is Not Enough for Coding Agents on Real-Time Code](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1793820997310)
+
+The first-place approach is documented as a benchmark-integrity case study, not as an endorsed coding-agent recipe. Its official standing and the public dispute are described in [09-winners-postmortems.zh-CN.md](09-winners-postmortems.zh-CN.md).
 
 ## Public discussions
 
